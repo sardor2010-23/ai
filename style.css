@@ -1,0 +1,23 @@
+body{
+    margin:0;
+    background:black;
+    overflow:hidden;
+}
+
+video{
+    width:100vw;
+    height:100vh;
+    object-fit:cover;
+}
+
+button{
+    position:absolute;
+    bottom:40px;
+    left:50%;
+    transform:translateX(-50%);
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    border:none;
+    font-size:40px;
+}
